@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Пять букв без интернета: бесплатная головоломка</title>
+<meta name="description" content="Угадывайте слова из пяти букв и собирайте кота. Игра для Android, работает без интернета.">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html"><img src="img/icon.png" width="44" height="44" alt=""><span>Пять букв без интернета: бесплатная головоломка</span></a>
+  <nav><a href="#play">Как играть</a><a href="#faq">Вопросы</a><a href="#help">Поддержка</a></nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div>
+      <h1>Угадайте слово. <em>Соберите кота.</em></h1>
+      <p class="lead">Пять букв, шесть ходов и кот, который радуется каждой победе. Играть можно без интернета.</p>
+      <span class="store">Скоро в RuStore</span>
+    </div>
+    <img class="cat" src="img/cat-greeting.png" width="720" height="720" alt="Рыжий полосатый кот машет лапой">
+  </section>
+
+  <section id="play">
+    <h2>Как играть</h2>
+    <div class="board">
+      <div class="row" role="img" aria-label="Попытка «пилот»: буквы И, О и Т есть в слове, но в других местах">
+        <b class="no">П</b><b class="near">И</b><b class="no">Л</b><b class="near">О</b><b class="near">Т</b>
+      </div>
+      <p>Жёлтая буква есть в слове, но стоит в другом месте. Серой в слове нет.</p>
+      <div class="row" role="img" aria-label="Попытка «комик»: буквы К, О, И и К на своих местах">
+        <b class="yes">К</b><b class="yes">О</b><b class="no">М</b><b class="yes">И</b><b class="yes">К</b>
+      </div>
+      <p>Зелёная буква на своём месте. Осталась одна.</p>
+      <div class="row" role="img" aria-label="Ответ: котик">
+        <b class="yes">К</b><b class="yes">О</b><b class="yes">Т</b><b class="yes">И</b><b class="yes">К</b>
+      </div>
+      <p>Слово угадано! За победу кот получает сундук или монеты.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Что внутри</h2>
+    <div class="shots" tabindex="0" role="region" aria-label="Экраны игры">
+      <img src="img/1-game.jpg" width="608" height="1080" alt="Поле с буквами: три попытки угадать слово" loading="lazy">
+      <img src="img/2-daily.jpg" width="608" height="1080" alt="Главный экран: кот, календарь и кнопка «Играть»" loading="lazy">
+      <img src="img/3-hints.jpg" width="608" height="1080" alt="Подсказки открывают букву, убирают лишние и загадывают загадку" loading="lazy">
+      <img src="img/4-cat.jpg" width="608" height="1080" alt="Выбор окраса кота" loading="lazy">
+      <img src="img/5-chest.jpg" width="608" height="1080" alt="Из сундука появился кот редкого окраса" loading="lazy">
+      <img src="img/6-speed.jpg" width="608" height="1080" alt="Забег на скорость и список рекордов" loading="lazy">
+      <img src="img/7-dictionary.jpg" width="608" height="1080" alt="Словарь угаданных слов" loading="lazy">
+    </div>
+  </section>
+
+  <section id="faq">
+    <h2>Вопросы</h2>
+    <details><summary>Можно ли играть без интернета?</summary><p>Да. Слово дня, свободная игра, забег и словарь работают без сети. Интернет нужен только для рекламы и подарков за видео.</p></details>
+    <details><summary>Что означают цвета букв?</summary><p>Зелёная буква стоит на своём месте. Жёлтая есть в слове, но в другом месте. Серой в слове нет. На плитках есть и значки, поэтому цвета различать не обязательно.</p></details>
+    <details><summary>Как получить новый окрас, комнату или лежанку?</summary><p>Открывайте сундуки: их дают за победы, новые уровни и серию дней. Комнаты и лежанки можно купить за монеты, а сундук стоит 100 монет в магазине.</p></details>
+    <details><summary>Почему игра не приняла моё слово?</summary><p>Подходят обычные слова из пяти букв в начальной форме, без имён и названий. Если такого слова не хватает, напишите на <a href="mailto:lychurina@gmail.com">lychurina@gmail.com</a>.</p></details>
+    <details><summary>Сохранится ли прогресс на новом телефоне?</summary><p>Нет. Прогресс хранится только на вашем телефоне и не передаётся. Если удалить игру, он исчезнет.</p></details>
+    <details><summary>Какие данные собирает игра?</summary><p>Имя, телефон и почту игра не спрашивает. Рекламу показывает Яндекс и получает для этого технические данные о телефоне. Статистика и реклама по интересам включаются только с вашего согласия.</p></details>
+  </section>
+
+  <section id="help" class="help">
+    <img src="img/cat-reading.png" width="720" height="720" alt="" loading="lazy">
+    <div>
+      <h2>Поддержка</h2>
+      <p>Нашли ошибку, не хватает слова или есть идея? Напишите разработчику, Людмиле Чуриной.</p>
+      <p><a class="mail" href="mailto:lychurina@gmail.com">lychurina@gmail.com</a></p>
+    </div>
+  </section>
+</main>
+<footer>
+  <span>© 2026 Людмила Чурина</span>
+  <a href="index.html">Об игре</a>
+  <a href="privacy.html">Конфиденциальность</a>
+  <a href="terms.html">Соглашение</a>
+</footer>
+</body>
+</html>
